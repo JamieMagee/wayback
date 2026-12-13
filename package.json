@@ -20,7 +20,7 @@
     "@tsconfig/node-ts": "23.6.5",
     "@tsconfig/node24": "24.0.6",
     "@tsconfig/strictest": "2.0.9",
-    "@types/node": "24.19.4",
+    "@types/node": "24.19.5",
     "esbuild": "0.28.2",
     "nock": "15.0.7",
     "typescript": "7.0.2",
